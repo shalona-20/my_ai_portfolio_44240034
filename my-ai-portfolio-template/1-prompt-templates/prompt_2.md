@@ -1,48 +1,57 @@
-Prompt 02: Difficulty-Based MCQs
+PROMPT 02: DIFFICULTY-BASED MCQ GENERATION
 
-«TASK»
+---
 
-Generate MCQs at three difficulty levels: Easy, Medium and Hard.
+«TASK: WHAT I WANTED THE AI TO DO»
 
-«WEAK PROMPT»
+Generate multiple-choice questions at three difficulty levels: Easy, Medium and Hard, with four options, correct answers and explanations.
+
+---
+
+«WEAK PROMPT (BEFORE)»
 
 Create easy, medium and hard questions about the human heart.
 
-«IMPROVED PROMPT»
+---
+
+«IMPROVED PROMPT (AFTER)»
 
 ROLE:
 
-You are an experienced educational assessment designer and question paper setter.
+You are an experienced educational content creator and question paper setter.
 
 TASK:
 
-Generate 9 multiple-choice questions about the human heart, divided into Easy, Medium and Hard levels.
+Generate 9 multiple-choice questions (MCQs) about the human heart, divided into Easy, Medium and Hard levels.
 
 CONTEXT:
 
-These questions are designed for college students to evaluate their basic, intermediate and advanced understanding of the human heart.
+These questions are designed for college students to test their basic, intermediate and advanced understanding of human heart structure and functions.
 
-INSTRUCTIONS:
+INSTRUCTIONS / CONSTRAINTS:
 
 1. Generate exactly 9 MCQs.
-2. Divide them into 3 Easy, 3 Medium and 3 Hard questions.
+2. Divide the questions into 3 Easy, 3 Medium and 3 Hard questions.
 3. Each question must have 4 options (A, B, C and D).
 4. Provide only one correct answer for each question.
-5. Include a clear explanation for every answer.
-6. Easy questions should cover basic concepts.
-7. Medium questions should test understanding of heart functions.
+5. Include a clear explanation for every correct answer.
+6. Easy questions should cover basic concepts of the human heart.
+7. Medium questions should test understanding of heart structure and functions.
 8. Hard questions should test application and deeper knowledge.
-9. Avoid repeated or confusing questions.
-10. Ensure scientific accuracy.
+9. Avoid repeated questions.
+10. Ensure all information is scientifically accurate.
+11. Do not provide ambiguous or confusing options.
 
-FORMAT:
+FORMAT / AUDIENCE / TONE:
 
 - Organize questions under Easy, Medium and Hard headings.
-- Number all questions.
-- Display four options clearly.
+- Use numbered questions.
+- Display options clearly as A, B, C and D.
 - Mention the correct answer separately.
-- Include a short explanation.
-- Use simple and clear English suitable for college students.
+- Provide a short explanation below each answer.
+- Use simple, clear and educational English suitable for college students.
+
+---
 
 «SCORES (1 TO 5)»
 
@@ -58,20 +67,30 @@ Copilot| After| 5| 5| 5| 5
 
 Note: Scores are provisional estimates and must be checked against actual AI outputs before final submission.
 
-«FAILURE»
+---
 
-The weak prompt did not clearly define the number of questions, distribution across difficulty levels, answer options or explanation requirements. This could lead to an unbalanced set of questions.
+«FAILURE OBSERVED»
 
-«CHANGES»
+The weak prompt did not clearly specify the exact number of questions, distribution across difficulty levels, number of options or explanation requirements. The output could vary in structure and difficulty.
 
-Specified the exact number of questions, difficulty-wise distribution, answer options, explanations and expected question complexity.
+---
 
-«RESULT»
+«CHANGE MADE»
+
+Added a specific role, clear task, educational context, detailed instructions and a structured output format. Also specified the number of questions and their distribution across Easy, Medium and Hard levels.
+
+---
+
+«RESULT AFTER CHANGE»
 
 Improved
 
-The improved prompt produces a more organized question set with a balanced distribution of Easy, Medium and Hard questions.
+The improved prompt provides clearer instructions and a balanced set of MCQs with different difficulty levels, correct answers and explanations.
 
-«CONCLUSION»
+---
 
-The improved prompt provides better control over question difficulty and structure. It helps generate MCQs suitable for different levels of student understanding. Comparing ChatGPT, Gemini, Claude and Copilot helps evaluate their performance in relevance, formatting, tone and accuracy.
+«HONEST CONCLUSION»
+
+The improved prompt gives better control over question difficulty and output structure than the weak prompt. It clearly defines the expected number of questions, answer format and explanation requirements. Comparing ChatGPT, Gemini, Claude and Copilot helps evaluate their performance in relevance, formatting, tone and accuracy.
+
+
