@@ -1,4 +1,4 @@
-Test Log
+TEST LOG
 
 Model: "openai/gpt-oss-20b"
 
@@ -6,27 +6,32 @@ Model: "openai/gpt-oss-20b"
 
 No.| Fact Topic| Result| Notes
 1| Database| Pass| Distractor too obvious
-2| DBMS| Pass| 
-3| Relational Model| Pass| 
-4| Primary Key| Fail| Two options are true (NULL and composite)
-5| Foreign Key| Pass| 
-6| Candidate Key| Pass| 
-7| Super Key| Pass| Option 4 is partly true
-8| Normalization| Pass| 
-9| First Normal Form| Pass| 
-10| Second Normal Form| Pass| 
-11| Very Short Fact (SQL is a language)| Pass| Correct, but added details not in the fact
-12| Contradicting Facts (T002 vs T003)| T002 Rejected| Invalid JSON error (400). T003: Not tested
+2| DBMS| Pass| —
+3| Relational Model| Pass| —
+4| Primary Key| Fail| Two options true (NULL and composite)
+5| Foreign Key| Pass| —
+6| Candidate Key| Pass| —
+7| Super Key| Pass| Option 4 partly true
+8| Normalization| Pass| —
+9| First Normal Form| Pass| —
+10| Second Normal Form| Pass| —
+11| Very Short Fact (SQL is a language)| Pass| Added detail not in fact
+12| Contradicting Facts (T002 vs T003)| Rejected| Invalid JSON error (400); T003 not tested
 
 2. Quiz Mode Summary
 
-Metric| Count
+Metric| Result
 Quiz Mode Score| 10/10
 Total Generated| 10
 Rejected by Validation| 0
-Invalid AI Output (JSON Error)| 1
+Invalid AI Output| 1
 Edge Case| T002
 
-3. Overall Result
+3. Overall Summary
 
-10 questions were generated successfully and achieved a quiz score of 10/10. One invalid JSON output occurred during the contradicting-facts edge case (T002).
+Description| Result
+Model Tested| openai/gpt-oss-20b
+Successful Quiz Score| 10/10
+Validation Status| 10 generated, 0 rejected
+JSON Error| 1
+Main Issue| Invalid JSON in edge case T002
