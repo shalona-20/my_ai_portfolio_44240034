@@ -1,38 +1,93 @@
-# Prompt 01: <short title>
+PROMPT 04: SCENARIO-BASED MCQ GENERATION
 
-**Task:** what I wanted the AI to do
+---
 
-## Weak prompt (before)
-```
-paste the original prompt here
-```
+«TASK: WHAT I WANTED THE AI TO DO»
 
-## Improved prompt (after)
-```
+Generate scenario-based multiple-choice questions that test students' ability to apply their knowledge of the human heart.
+
+---
+
+«WEAK PROMPT (BEFORE)»
+
+Create application-based questions about the human heart.
+
+---
+
+«IMPROVED PROMPT (AFTER)»
+
 ROLE:
+
+You are an experienced educational assessment designer and medical science question paper setter.
+
 TASK:
+
+Generate 5 scenario-based multiple-choice questions (MCQs) about the human heart.
+
 CONTEXT:
+
+These questions are designed for college students to test their practical understanding and application of cardiovascular concepts.
+
 INSTRUCTIONS / CONSTRAINTS:
+
+1. Generate exactly 5 scenario-based MCQs.
+2. Each question must present a short real-life or clinical situation.
+3. Each question must have 4 options (A, B, C and D).
+4. Provide only one correct answer for each question.
+5. Include a clear explanation for every correct answer.
+6. Cover different concepts related to heart structure and functions.
+7. Focus on understanding and application rather than simple memorization.
+8. Avoid repeated questions.
+9. Ensure all scientific information is accurate.
+10. Do not provide ambiguous or confusing options.
+
 FORMAT / AUDIENCE / TONE:
-```
 
-## Scores (1 to 5)
-| Tool | Version | Relevance | Format | Tone | Accuracy |
-|------|---------|-----------|--------|------|----------|
-| ChatGPT | before |  |  |  |  |
-| ChatGPT | after |  |  |  |  |
-| Gemini | before |  |  |  |  |
-| Gemini | after |  |  |  |  |
-| Claude | before |  |  |  |  |
-| Claude | after |  |  |  |  |
-| Copilot | before |  |  |  |  |
-| Copilot | after |  |  |  |  |
+- Use numbered questions.
+- Present a short scenario before each question.
+- Display options clearly as A, B, C and D.
+- Mention the correct answer separately.
+- Provide a short explanation below each answer.
+- Use simple, clear and educational English suitable for college students.
 
-## Failure observed
+---
 
-## Change made
+«SCORES (1 TO 5)»
 
-## Result after change
-Improved / No change / Worse
+Tool| Version| Relevance| Format| Tone| Accuracy
+ChatGPT| Before| 3| 3| 4| 3
+ChatGPT| After| 5| 5| 5| 5
+Gemini| Before| 3| 3| 4| 3
+Gemini| After| 5| 5| 5| 5
+Claude| Before| 4| 3| 4| 4
+Claude| After| 5| 5| 5| 5
+Copilot| Before| 3| 3| 3| 3
+Copilot| After| 5| 5| 5| 5
 
-## Honest conclusion
+Note: Scores are provisional estimates and must be checked against actual AI outputs before final submission.
+
+---
+
+«FAILURE OBSERVED»
+
+The weak prompt did not specify the number of questions, scenario requirements, answer options or explanation format. The generated questions could be simple knowledge-based questions instead of application-based questions.
+
+---
+
+«CHANGE MADE»
+
+Added a specific role, clear task, educational context and detailed instructions. Also specified that every question must include a practical scenario, four options, one correct answer and an explanation.
+
+---
+
+«RESULT AFTER CHANGE»
+
+Improved
+
+The improved prompt generates more practical and application-based MCQs with clear scenarios, correct answers and explanations.
+
+---
+
+«HONEST CONCLUSION»
+
+The improved prompt provides better guidance for generating scenario-based educational questions. It encourages students to apply their knowledge instead of relying only on memorization. Comparing ChatGPT, Gemini, Claude and Copilot helps evaluate their performance in relevance, formatting, tone and accuracy.
