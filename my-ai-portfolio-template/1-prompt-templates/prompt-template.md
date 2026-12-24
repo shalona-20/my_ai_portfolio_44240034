@@ -1,3 +1,18 @@
+# Prompt 01: <short title>
+
+**Task:** what I wanted the AI to do
+
+## Weak prompt (before)
+```
+paste the original prompt here
+```
+
+## Improved prompt (after)
+```
+ROLE:You are a biology teacher
+TASK:Explain Photosynthesis to a class 8 student
+CONTEXT:The student is having an examination. 
+INSTRUCTIONS :Need to respond in 5 bullet points , under 100 words , with one real life example
 ```
 
 ## Scores (1 to 5)
@@ -20,5 +35,6 @@
 Improved / No change / Worse
 
 ## Honest conclusion
+
 
 
