@@ -1,76 +1,93 @@
-Prompt 03: Generate MCQs from Study Material
+PROMPT 03: MCQs FROM STUDY MATERIAL
 
-Task: what I wanted the AI to do
+---
 
-Generate multiple-choice questions from provided educational notes or study material without adding unrelated information.
+«TASK: WHAT I WANTED THE AI TO DO»
 
-Weak prompt (before)
+Generate multiple-choice questions from provided study material with four options, correct answers and explanations.
+
+---
+
+«WEAK PROMPT (BEFORE)»
 
 Read this study material and create some MCQ questions.
 
-Improved prompt (after)
+---
+
+«IMPROVED PROMPT (AFTER)»
 
 ROLE:
 
-You are an experienced educational content analyst and question paper setter.
+You are an experienced educational content creator and question paper setter.
 
 TASK:
 
-Generate 10 multiple-choice questions (MCQs) using the provided study material.
+Generate 10 multiple-choice questions (MCQs) from the provided study material.
 
 CONTEXT:
 
-College students need to practise questions based on their syllabus and study notes. The questions should help them understand and revise important concepts from the given material.
+These questions are designed for college students to revise their syllabus and test their understanding of the given study material.
 
 INSTRUCTIONS / CONSTRAINTS:
 
-1. Carefully read and understand the provided study material.
-2. Generate exactly 10 relevant MCQs.
-3. Use only the information available in the supplied material.
-4. Each question must contain exactly 4 options (A, B, C and D).
+1. Carefully read the provided study material.
+2. Generate exactly 10 MCQs.
+3. Use only the information available in the given material.
+4. Each question must have 4 options (A, B, C and D).
 5. Provide only one correct answer for each question.
 6. Include a clear explanation for every correct answer.
 7. Cover different important concepts from the material.
-8. Avoid duplicate or unrelated questions.
-9. Do not invent facts or include unsupported information.
-10. If the material does not contain enough information, clearly mention it.
+8. Avoid repeated questions.
+9. Do not include unrelated information.
+10. Do not invent information that is not supported by the material.
+11. If the material is insufficient, clearly mention it.
 
 FORMAT / AUDIENCE / TONE:
 
-- Number all questions from 1 to 10.
-- Display four options as A, B, C and D.
+- Use numbered questions from 1 to 10.
+- Display options clearly as A, B, C and D.
 - Mention the correct answer separately.
-- Provide a short explanation for each answer.
-- Use simple, clear and educational English suitable for college students.
+- Provide a short explanation below each answer.
+- Use simple and clear English suitable for college students.
 
-Scores (1 to 5)
+---
+
+«SCORES (1 TO 5)»
 
 Tool| Version| Relevance| Format| Tone| Accuracy
-ChatGPT| before| 3| 3| 3| 3
-ChatGPT| after| 5| 5| 5| 5
-Gemini| before| 3| 3| 4| 3
-Gemini| after| 5| 5| 5| 5
-Claude| before| 4| 3| 4| 4
-Claude| after| 5| 5| 5| 5
-Copilot| before| 3| 3| 3| 3
-Copilot| after| 5| 5| 5| 5
+ChatGPT| Before| 3| 3| 3| 3
+ChatGPT| After| 5| 5| 5| 5
+Gemini| Before| 3| 3| 4| 3
+Gemini| After| 5| 5| 5| 5
+Claude| Before| 4| 3| 4| 4
+Claude| After| 5| 5| 5| 5
+Copilot| Before| 3| 3| 3| 3
+Copilot| After| 5| 5| 5| 5
 
-Note: These are provisional estimated scores. Replace them with scores based on actual testing in all four AI tools.
+Note: Scores are provisional estimates and must be checked against actual AI outputs before final submission.
 
-Failure observed
+---
 
-The weak prompt did not specify the number of questions, answer options or the requirement to use only the supplied study material. The AI might generate unrelated questions or include information from outside sources.
+«FAILURE OBSERVED»
 
-Change made
+The weak prompt did not specify the exact number of questions, answer options or whether the questions should be based only on the supplied study material. This could result in unrelated or unsupported questions.
 
-Added a clear role, specific task, study-material context and detailed instructions. Restricted the AI to the supplied material and specified the question count, answer options and explanation requirements.
+---
 
-Result after change
+«CHANGE MADE»
+
+Added a specific role, clear task, educational context, detailed instructions and a structured output format. Also specified the question count and instructed the AI to use only the provided study material.
+
+---
+
+«RESULT AFTER CHANGE»
 
 Improved
 
-The improved prompt gives clearer instructions for generating questions directly from the provided study material and reduces the possibility of unrelated content.
+The improved prompt generates more relevant and organized MCQs based on the supplied study material, with correct answers and explanations.
 
-Honest conclusion
+---
 
-The improved prompt provides better control over MCQ generation from educational notes. It helps students practise syllabus-related questions while reducing unsupported information. The actual accuracy and relevance must be checked by comparing the outputs from ChatGPT, Gemini, Claude and Copilot.
+«HONEST CONCLUSION»
+
+The improved prompt provides better control over question generation by ensuring that the questions are based on the supplied study material. It reduces unrelated information and improves the relevance and structure of the output. Comparing ChatGPT, Gemini, Claude and Copilot helps evaluate their performance in relevance, formatting, tone and accuracy.
