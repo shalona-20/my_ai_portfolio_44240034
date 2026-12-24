@@ -1,0 +1,116 @@
+fact_id,subject,topic,fact,difficulty
+F001,DBMS,Database,"A database is an organized collection of data that can be stored, accessed, and managed electronically.",Easy
+F002,DBMS,DBMS,"A database management system (DBMS) is software used to define, create, maintain, and control access to databases.",Easy
+F003,DBMS,Relational Model,"The relational model represents data as relations, commonly implemented as tables with rows and columns.",Easy
+F004,DBMS,Primary Key,A primary key uniquely identifies each row in a table and cannot contain NULL values.,Easy
+F005,DBMS,Foreign Key,"A foreign key is a column or set of columns that references a candidate key, usually the primary key, in another table.",Easy
+F006,DBMS,Candidate Key,A candidate key is a minimal set of attributes that uniquely identifies a row in a relation.,Medium
+F007,DBMS,Super Key,A super key is any set of one or more attributes that uniquely identifies a row in a relation.,Medium
+F008,DBMS,Normalization,Normalization organizes relational tables to reduce redundancy and avoid certain update anomalies.,Easy
+F009,DBMS,First Normal Form,A relation is in first normal form (1NF) when each attribute contains atomic values and there are no repeating groups.,Medium
+F010,DBMS,Second Normal Form,A relation is in second normal form (2NF) when it is in 1NF and every non-prime attribute is fully functionally dependent on every candidate key.,Hard
+F011,DBMS,Third Normal Form,"A relation is in third normal form (3NF) when it is in 2NF and has no transitive dependency of non-prime attributes on candidate keys, subject to the formal 3NF condition.",Hard
+F012,DBMS,SQL,"SQL is a language used to define, query, and manipulate data in relational database systems.",Easy
+F013,DBMS,SELECT,The SQL SELECT statement retrieves data from one or more tables or other queryable sources.,Easy
+F014,DBMS,WHERE,The SQL WHERE clause filters rows according to a specified search condition.,Easy
+F015,DBMS,JOIN,A SQL JOIN combines rows from two or more sources using a related-column condition or another join condition.,Easy
+F016,DBMS,INNER JOIN,An INNER JOIN returns rows for which the join condition matches in both joined sources.,Medium
+F017,DBMS,LEFT JOIN,A LEFT OUTER JOIN preserves all rows from the left source and supplies matching right-side values where available.,Medium
+F018,DBMS,Index,A database index is an auxiliary data structure that can help the DBMS locate rows more efficiently.,Easy
+F019,DBMS,Transaction,A database transaction is a logical unit of work that is treated as a single operation by the DBMS.,Easy
+F020,DBMS,ACID,"ACID stands for atomicity, consistency, isolation, and durability, four commonly cited transaction properties.",Easy
+F021,DBMS,Atomicity,Atomicity means a transaction's operations are treated as an all-or-nothing unit.,Medium
+F022,DBMS,Consistency,Consistency means a committed transaction preserves the database's declared integrity rules.,Medium
+F023,DBMS,Isolation,Isolation concerns how concurrent transactions are prevented from interfering in ways that violate the chosen isolation level.,Medium
+F024,DBMS,Durability,Durability means committed transaction effects are intended to survive system failures.,Medium
+F025,DBMS,Deadlock,A database deadlock occurs when transactions wait indefinitely for resources held by one another in a cycle.,Medium
+F026,DBMS,View,A database view is a named query whose result can be presented like a virtual table.,Easy
+F027,DBMS,Stored Procedure,A stored procedure is a named collection of SQL or procedural statements stored and executed by a database system.,Medium
+F028,DBMS,Trigger,A database trigger is code that runs automatically in response to specified database events.,Medium
+F029,DBMS,ER Model,"An entity-relationship model describes data using entities, attributes, and relationships.",Easy
+F030,DBMS,Functional Dependency,A functional dependency X → Y means that each value of attribute set X determines exactly one value of attribute set Y in a relation.,Hard
+F031,OS,Operating System,An operating system manages computer hardware and provides services for application programs.,Easy
+F032,OS,Kernel,"The kernel is the central part of an operating system that manages core resources such as CPU time, memory, and devices.",Easy
+F033,OS,Process,A process is a program in execution together with its current state and allocated resources.,Easy
+F034,OS,Thread,A thread is an execution unit within a process; threads in the same process typically share its address space.,Easy
+F035,OS,Process State,"Common process states include new, ready, running, waiting or blocked, and terminated.",Easy
+F036,OS,Context Switching,A context switch saves the state of one execution context and restores another so the CPU can switch tasks.,Medium
+F037,OS,CPU Scheduling,CPU scheduling selects a ready process or thread to run on a processor.,Easy
+F038,OS,FCFS Scheduling,"First-Come, First-Served scheduling selects processes in the order they enter the ready queue.",Easy
+F039,OS,Round Robin,Round Robin scheduling assigns each ready process a time slice in cyclic order.,Medium
+F040,OS,Shortest Job First,Shortest Job First scheduling selects the ready process with the smallest estimated CPU burst.,Medium
+F041,OS,Deadlock,"An operating-system deadlock is a situation in which a set of processes are permanently blocked, each waiting for a resource or event held by another process in the set.",Medium
+F042,OS,Deadlock Conditions,"The four necessary conditions commonly associated with deadlock are mutual exclusion, hold and wait, no preemption, and circular wait.",Hard
+F043,OS,Virtual Memory,"Virtual memory gives processes an address space that is mapped to physical memory and, when supported, secondary storage.",Easy
+F044,OS,Paging,Paging divides virtual memory into fixed-size pages and physical memory into fixed-size frames.,Medium
+F045,OS,Page Fault,A page fault occurs when a process accesses a virtual page that is not currently mapped as present in physical memory.,Medium
+F046,OS,Thrashing,Thrashing is a condition in which excessive paging activity leaves little time for useful process execution.,Hard
+F047,OS,Semaphore,A semaphore is a synchronization primitive that uses a counter and atomic operations to coordinate access to shared resources.,Medium
+F048,OS,Mutex,A mutex is a mutual-exclusion lock used to ensure that only one thread at a time enters a protected critical section.,Easy
+F049,OS,System Call,A system call is a controlled interface through which a user program requests a service from the operating-system kernel.,Medium
+F050,OS,File System,"A file system defines how files and directories are named, organized, stored, and retrieved.",Easy
+F051,OS,Interrupt,An interrupt is a signal that causes the processor to pause its current instruction flow and run an interrupt-handling routine.,Medium
+F052,OS,Cache Memory,Cache memory stores copies of data likely to be used again so that access can be faster than retrieving it from a slower level of memory.,Easy
+F053,OS,Monolithic Kernel,A monolithic kernel implements many operating-system services within a large kernel address space.,Hard
+F054,OS,Microkernel,A microkernel keeps a relatively small set of core mechanisms in kernel space and moves many services to user space.,Hard
+F055,OS,Multitasking,Multitasking is the operating system's ability to manage the execution of multiple tasks over time.,Easy
+F056,OS,Concurrency,"Concurrency is the composition of multiple tasks whose execution overlaps in time, whether or not they run simultaneously.",Medium
+F057,OS,Race Condition,A race condition occurs when a program's result depends on the timing or interleaving of concurrent operations.,Medium
+F058,OS,Critical Section,A critical section is a part of a program that accesses shared data or resources and requires suitable synchronization.,Easy
+F059,OS,Fragmentation,Memory fragmentation is wasted memory space caused by the way memory is allocated and freed.,Medium
+F060,Computer Networks,Computer Network,A computer network is a group of interconnected devices that exchange data using communication links and protocols.,Easy
+F061,Computer Networks,Protocol,A network protocol is a set of rules that governs communication and data exchange between devices.,Easy
+F062,Computer Networks,OSI Model,"The OSI reference model describes network communication using seven layers: physical, data link, network, transport, session, presentation, and application.",Easy
+F063,Computer Networks,TCP/IP Model,"The TCP/IP model groups network functions into link, internet, transport, and application layers in its commonly used four-layer form.",Medium
+F064,Computer Networks,IP Address,An IP address identifies a network interface for communication using the Internet Protocol.,Easy
+F065,Computer Networks,IPv4,"IPv4 uses 32-bit addresses, commonly written as four decimal octets.",Easy
+F066,Computer Networks,IPv6,IPv6 uses 128-bit addresses and was designed in part to provide a much larger address space than IPv4.,Easy
+F067,Computer Networks,MAC Address,A MAC address is a link-layer identifier used to identify a network interface on a local network technology such as Ethernet.,Medium
+F068,Computer Networks,DNS,The Domain Name System translates domain names into information such as IP addresses.,Easy
+F069,Computer Networks,DHCP,Dynamic Host Configuration Protocol can automatically provide hosts with configuration information such as IP addresses and network settings.,Medium
+F070,Computer Networks,Router,A router forwards packets between different IP networks using routing information.,Easy
+F071,Computer Networks,Switch,A network switch commonly forwards Ethernet frames within a local area network using MAC address information.,Easy
+F072,Computer Networks,Hub,An Ethernet hub repeats incoming signals to its other ports rather than selectively forwarding frames by destination MAC address.,Medium
+F073,Computer Networks,TCP,"Transmission Control Protocol provides a reliable, ordered byte-stream service between communicating applications.",Easy
+F074,Computer Networks,UDP,User Datagram Protocol provides a connectionless datagram service without TCP's built-in delivery and ordering guarantees.,Easy
+F075,Computer Networks,HTTP,Hypertext Transfer Protocol is an application-layer protocol used for transferring web resources.,Easy
+F076,Computer Networks,HTTPS,"HTTPS is HTTP communication protected using TLS, providing encryption and server authentication when correctly configured.",Medium
+F077,Computer Networks,FTP,File Transfer Protocol is an application-layer protocol designed for transferring files between systems.,Easy
+F078,Computer Networks,Latency,"Network latency is the time taken for data to travel from a source to a destination or for a response to return, depending on the measurement used.",Medium
+F079,Computer Networks,Bandwidth,Bandwidth describes the capacity of a communication link to transfer data per unit of time.,Easy
+F080,Computer Networks,Packet,A packet is a formatted unit of data carried by a network protocol.,Easy
+F081,Computer Networks,Firewall,A firewall applies security rules to allow or block network traffic.,Easy
+F082,Computer Networks,NAT,Network Address Translation modifies IP address information in packet headers as traffic passes through a network device.,Medium
+F083,Computer Networks,Subnet Mask,An IPv4 subnet mask identifies which bits of an IP address represent the network prefix and which represent the host portion.,Medium
+F084,Computer Networks,ARP,Address Resolution Protocol maps an IPv4 address to a link-layer address on a local network.,Medium
+F085,Computer Networks,Three-Way Handshake,"TCP connection establishment commonly uses SYN, SYN-ACK, and ACK segments in a three-way handshake.",Medium
+F086,Python,Python,"Python is a high-level, general-purpose programming language with dynamic typing and an emphasis on readable syntax.",Easy
+F087,Python,Variable,A Python variable name refers to an object; assignment binds the name to that object.,Easy
+F088,Python,Data Types,"Built-in Python data types include integers, floating-point numbers, strings, lists, tuples, dictionaries, and sets.",Easy
+F089,Python,List,"A Python list is an ordered, mutable sequence that can contain elements of different types.",Easy
+F090,Python,Tuple,"A Python tuple is an ordered, immutable sequence.",Easy
+F091,Python,Dictionary,A Python dictionary stores key-value pairs and uses hashable keys.,Easy
+F092,Python,Set,A Python set is an unordered collection of distinct hashable elements.,Easy
+F093,Python,Function,A Python function is a reusable block of code defined with the def statement or created with a lambda expression.,Easy
+F094,Python,Parameter and Argument,"A parameter is a name in a function definition, while an argument is a value supplied when the function is called.",Medium
+F095,Python,Loop,Python provides for and while statements for repeated execution of code.,Easy
+F096,Python,Conditional,"The if, elif, and else statements control execution based on Boolean conditions.",Easy
+F097,Python,List Comprehension,"A list comprehension creates a list by evaluating an expression for items in an iterable, optionally applying a condition.",Medium
+F098,Python,Exception,An exception is an event represented by an object that interrupts normal program flow unless it is handled.,Medium
+F099,Python,try-except,A try-except statement lets a program handle specified exceptions raised while executing the try suite.,Easy
+F100,Python,Module,A Python module is a file or module object that provides definitions and statements that can be imported.,Medium
+F101,Python,Class,A Python class defines a type and provides a way to bundle data and functionality together.,Easy
+F102,Python,Object,"An object is an instance of a class and has identity, type, and value.",Easy
+F103,Python,Inheritance,Inheritance allows a class to derive attributes and methods from one or more base classes.,Medium
+F104,Python,Polymorphism,Polymorphism allows different object types to be used through a common interface when they support the required operations.,Medium
+F105,Python,File Handling,"Python file objects support operations such as reading, writing, and closing files; using with helps ensure timely cleanup.",Easy
+F106,Python,Slicing,Python slicing selects a portion of a sequence using the start:stop:step notation.,Medium
+F107,Python,Indentation,Python uses indentation to define suites of statements and therefore makes indentation part of its syntax.,Easy
+F108,Python,PEP 8,PEP 8 is the Python style guide that gives conventions for writing readable Python code.,Easy
+F109,Python,Generator,A generator function uses yield to produce a sequence of values lazily as it is iterated.,Hard
+F110,Python,Decorator,A decorator is a callable that takes another callable and returns a modified or wrapped callable.,Hard
+F111,Python,Mutable Object,A mutable object can be changed after it is created; lists and dictionaries are common examples.,Medium
+F112,Python,Immutable Object,An immutable object cannot be changed after it is created; integers and strings are common examples.,Medium
+F113,Python,None,None is Python's singleton object used to represent the absence of a value.,Easy
+F114,Python,Boolean,The bool type has two values: True and False.,Easy
+F115,Python,Lambda,A lambda expression creates a small anonymous function consisting of a single expression.,Medium
